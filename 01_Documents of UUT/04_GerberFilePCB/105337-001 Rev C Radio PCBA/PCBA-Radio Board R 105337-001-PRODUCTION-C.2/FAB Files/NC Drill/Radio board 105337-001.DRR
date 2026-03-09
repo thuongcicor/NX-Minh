@@ -1,0 +1,25 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: Radio board 105337-001.PcbDoc   3/12/2025  10:30:33 AM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : Radio board 105337-001.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.102mm (4mil)                                            Round             9         PTH        55.70mm (2.19inch)
+T2      0.152mm (6mil)                                            Round             392       PTH        666.34mm (26.23inch)
+T3      0.203mm (8mil)                                            Round             70        PTH        184.38mm (7.26inch)
+T4      0.254mm (10mil)                                           Round             67        PTH        206.59mm (8.13inch)
+T5      0.3mm (12mil)                                             Round             92        PTH        327.74mm (12.90inch)
+T6      0.305mm (12mil)                                           Round             9         PTH        9.60mm (0.38inch)
+T7      0.508mm (20mil)                                           Round             4         PTH        12.01mm (0.47inch)
+T8      1.02mm (40mil)                                            Round             6         PTH        24.51mm (0.97inch)
+T9      1.6mm (63mil)           +0.05mm (2mil)/-0.025mm (1mil)    Round             3         PTH        65.45mm (2.58inch)
+T10     0.55mm (22mil)                                            Round             2         NPTH       5.70mm (0.22inch)
+T11     0.995mm (39mil)                                           Round             3         NPTH       7.21mm (0.28inch)
+T12     2.375mm (94mil)                                           Round             4         NPTH       11.43mm (0.45inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              661
+
+Total Processing Time (hh:mm:ss) : 00:00:01

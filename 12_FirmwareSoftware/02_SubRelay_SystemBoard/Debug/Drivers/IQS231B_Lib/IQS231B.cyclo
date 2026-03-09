@@ -1,0 +1,3 @@
+../Drivers/IQS231B_Lib/IQS231B.c:10:19:IQS231B_Init	1
+../Drivers/IQS231B_Lib/IQS231B.c:20:19:IQS231B_ReadTouchState	1
+../Drivers/IQS231B_Lib/IQS231B.c:25:19:IQS231B_ReadProxState	1

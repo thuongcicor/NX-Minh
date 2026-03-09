@@ -1,0 +1,10 @@
+Output: Board Stack
+Type  : Report Board Stack
+From  : PCB Document [System_PCBA_105338-001.PcbDoc]
+   Generated File[System_PCBA_105338-001.xls]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 12:33:22 PM On 7/7/2025

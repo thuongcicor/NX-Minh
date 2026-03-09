@@ -1,0 +1,13 @@
+G04:AMPARAMS|DCode=31|XSize=1.45mm|YSize=0.3mm|CornerRadius=0.0495mm|HoleSize=0mm|Usage=FLASHONLY|Rotation=0.000|XOffset=0mm|YOffset=0mm|HoleType=Round|Shape=RoundedRectangle|*
+%AMROUNDEDRECTD31*
+21,1,1.4500,0.2010,0,0,0.0*
+21,1,1.3510,0.3000,0,0,0.0*
+1,1,0.0990,0.6755,-0.1005*
+1,1,0.0990,-0.6755,-0.1005*
+1,1,0.0990,-0.6755,0.1005*
+1,1,0.0990,0.6755,0.1005*
+%
+G04:AMPARAMS|DCode=61|XSize=0.5153mm|YSize=0.4725mm|CornerRadius=0mm|HoleSize=0mm|Usage=FLASHONLY|Rotation=315.000|XOffset=0mm|YOffset=0mm|HoleType=Round|Shape=Rectangle|*
+%AMROTATEDRECTD61*
+4,1,4,-0.3493,0.0152,-0.0152,0.3493,0.3493,-0.0152,0.0152,-0.3493,-0.3493,0.0152,0.0*
+%

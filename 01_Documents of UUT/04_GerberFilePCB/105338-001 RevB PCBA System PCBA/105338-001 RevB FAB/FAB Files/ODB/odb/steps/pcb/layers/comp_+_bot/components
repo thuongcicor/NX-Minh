@@ -1,0 +1,523 @@
+UNITS=MM
+#
+#Component attribute names
+#
+@0 .comp_mount_type
+@1 .comp_height
+
+# CMP 0
+CMP 21 -74.0029 6.00007436 270 N TP15 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -74.0029 6.00007436 270 N 29 1 1
+#
+# CMP 1
+CMP 1 -89.662 -2.00000108 180 N FB4 BLM18SG221TN1D ;0=1,1=2.6500
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Core_Material 'Ferrite'
+PRP Current_Rating '2.5A'
+PRP DC_Current '2.5A'
+PRP DC_Resistance_(DCR) '40mR'
+PRP DC_Resistance-Max '40mR'
+PRP Depth '0.95mm'
+PRP Height '0.8mm'
+PRP Impedance '220R'
+PRP Lead_Free 'Lead Free'
+PRP Length '1.6mm'
+PRP Material 'Ferrite'
+PRP Max_Current_Rating '2.5A'
+PRP Max_DC_Current '2.5A'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Number_of_Circuits '1'
+PRP Number_of_Lines '1'
+PRP Number_of_Pins '2'
+PRP Package_Quantity '1'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP REACH_SVHC 'No SVHC'
+PRP RoHS_Compliant 'Yes'
+PRP Series 'BLM18S'
+PRP Termination 'SMD/SMT'
+PRP Test_Frequency '100MHz'
+PRP Tolerance '25%'
+PRP Weight '7.1E-05oz'
+PRP Width '0.8mm'
+TOP 0 -90.43808176 -2.00000108 0 N 3 11 1
+TOP 1 -88.88591824 -2.00000108 0 N 4 2 2
+#
+# CMP 2
+CMP 14 -80.6939966 0 270 N J4 S3B-PH-SM4-TB(LF)(SN) ;0=1,1=2.6500
+PRP Color 'Natural'
+PRP Connector_Type 'Header'
+PRP Contact_Finish_-_Mating 'TIN'
+PRP Contact_Material 'Copper Alloy'
+PRP Contact_Mating_Length '0.13inch'
+PRP Contact_Plating 'Tin'
+PRP Contact_Resistance '10mR'
+PRP Contact_Shape 'Square'
+PRP Contact_Type 'Male Pin'
+PRP Current_Rating '2A'
+PRP Depth '7.6mm'
+PRP Fastening_Type 'Detent'
+PRP Flammability_Rating 'UL94 V-0'
+PRP Gender 'Male'
+PRP Height '9.4mm'
+PRP Housing_Color 'Beige'
+PRP Housing_Material 'Polyamide'
+PRP Insulation_Color 'Natural'
+PRP Insulation_Material 'Nylon'
+PRP Insulation_Resistance '1GR'
+PRP Lead_Free 'Lead Free'
+PRP Lead_Pitch '2mm'
+PRP Length '9.9mm'
+PRP Material 'Polyamide'
+PRP Max_Current_Rating '2A'
+PRP Max_Operating_Temperature '85°C'
+PRP Max_Voltage_Rating_(AC) '100V'
+PRP Max_Voltage_Rating_(DC) '100V'
+PRP Min_Operating_Temperature '-25°C'
+PRP Mount 'Surface Mount'
+PRP Number_of_Contacts '3'
+PRP Number_of_Poles '3'
+PRP Number_of_Positions '3'
+PRP Number_of_Rows '1'
+PRP Orientation 'Right Angle'
+PRP Packaging 'Tape and Reel'
+PRP Pitch '2mm'
+PRP REACH_SVHC 'No SVHC'
+PRP Series 'PH'
+PRP Termination 'Solder'
+PRP Voltage_Rating '100V'
+PRP Voltage_Rating_(AC) '100V'
+PRP Width '5mm'
+PRP Working_Voltage '100V'
+TOP 0 -83.94399772 -2.00000108 270 N 4 0 1
+TOP 1 -83.94399772 0 270 N 1 2 2
+TOP 2 -83.94399772 2.00000108 270 N 31 36 3
+TOP 3 -78.39399612 -4.34999892 270 N 0 4 4
+TOP 4 -78.39399612 4.34999892 270 N 0 5 5
+#
+# CMP 3
+CMP 8 -90.43808176 -0.508 270 N C20 GRM155R71C104KA88J ;0=1,1=0.0000
+PRP Capacitance '100nF'
+PRP Case_Code_(Imperial) '0402'
+PRP Case_Code_(Metric) '1005'
+PRP Case/Package '0402'
+PRP Depth '500µm'
+PRP Dielectric 'X7R'
+PRP Height '550µm'
+PRP Lead_Free 'Lead Free'
+PRP Length '1mm'
+PRP Manufacturer_Lifecycle_Status 'NRND'
+PRP Material 'Ceramic'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mount 'Surface Mount'
+PRP NexarPartId '9223238'
+PRP Number_of_Pins '2'
+PRP Packaging 'Cut Tape'
+PRP Radiation_Hardening 'No'
+PRP REACH_SVHC 'No SVHC'
+PRP RoHS 'Compliant'
+PRP Schedule_B '8532240020, 8532240020'
+PRP Termination 'SMD/SMT'
+PRP Thickness '500µm'
+PRP Tolerance '10%'
+PRP Voltage '16V'
+PRP Voltage_Rating '16V'
+PRP Voltage_Rating_(DC) '16V'
+PRP Width '500µm'
+TOP 0 -90.43808176 -0.9079992 270 N 3 10 1
+TOP 1 -90.43808176 -0.1080008 270 N 31 38 2
+#
+# CMP 4
+CMP 8 -88.88591824 -0.508 90 N C19 GRM155R71C104KA88J ;0=1,1=0.0000
+PRP Capacitance '100nF'
+PRP Case_Code_(Imperial) '0402'
+PRP Case_Code_(Metric) '1005'
+PRP Case/Package '0402'
+PRP Depth '500µm'
+PRP Dielectric 'X7R'
+PRP Height '550µm'
+PRP Lead_Free 'Lead Free'
+PRP Length '1mm'
+PRP Manufacturer_Lifecycle_Status 'NRND'
+PRP Material 'Ceramic'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mount 'Surface Mount'
+PRP NexarPartId '9223238'
+PRP Number_of_Pins '2'
+PRP Packaging 'Cut Tape'
+PRP Radiation_Hardening 'No'
+PRP REACH_SVHC 'No SVHC'
+PRP RoHS 'Compliant'
+PRP Schedule_B '8532240020, 8532240020'
+PRP Termination 'SMD/SMT'
+PRP Thickness '500µm'
+PRP Tolerance '10%'
+PRP Voltage '16V'
+PRP Voltage_Rating '16V'
+PRP Voltage_Rating_(DC) '16V'
+PRP Width '500µm'
+TOP 0 -88.88591824 -0.1080008 90 N 31 37 1
+TOP 1 -88.88591824 -0.9079992 90 N 4 1 2
+#
+# CMP 5
+CMP 14 -7.62 0 90 N J3 S3B-PH-SM4-TB(LF)(SN) ;0=1,1=2.6500
+PRP Color 'Natural'
+PRP Connector_Type 'Header'
+PRP Contact_Finish_-_Mating 'TIN'
+PRP Contact_Material 'Copper Alloy'
+PRP Contact_Mating_Length '0.13inch'
+PRP Contact_Plating 'Tin'
+PRP Contact_Resistance '10mR'
+PRP Contact_Shape 'Square'
+PRP Contact_Type 'Male Pin'
+PRP Current_Rating '2A'
+PRP Depth '7.6mm'
+PRP Fastening_Type 'Detent'
+PRP Flammability_Rating 'UL94 V-0'
+PRP Gender 'Male'
+PRP Height '9.4mm'
+PRP Housing_Color 'Beige'
+PRP Housing_Material 'Polyamide'
+PRP Insulation_Color 'Natural'
+PRP Insulation_Material 'Nylon'
+PRP Insulation_Resistance '1GR'
+PRP Lead_Free 'Lead Free'
+PRP Lead_Pitch '2mm'
+PRP Length '9.9mm'
+PRP Material 'Polyamide'
+PRP Max_Current_Rating '2A'
+PRP Max_Operating_Temperature '85°C'
+PRP Max_Voltage_Rating_(AC) '100V'
+PRP Max_Voltage_Rating_(DC) '100V'
+PRP Min_Operating_Temperature '-25°C'
+PRP Mount 'Surface Mount'
+PRP Number_of_Contacts '3'
+PRP Number_of_Poles '3'
+PRP Number_of_Positions '3'
+PRP Number_of_Rows '1'
+PRP Orientation 'Right Angle'
+PRP Packaging 'Tape and Reel'
+PRP Pitch '2mm'
+PRP REACH_SVHC 'No SVHC'
+PRP Series 'PH'
+PRP Termination 'Solder'
+PRP Voltage_Rating '100V'
+PRP Voltage_Rating_(AC) '100V'
+PRP Width '5mm'
+PRP Working_Voltage '100V'
+TOP 0 -4.36999888 2.00000108 90 N 2 0 1
+TOP 1 -4.36999888 0 90 N 1 1 2
+TOP 2 -4.36999888 -2.00000108 90 N 31 35 3
+TOP 3 -9.92000048 4.34999892 90 N 0 2 4
+TOP 4 -9.92000048 -4.34999892 90 N 0 3 5
+#
+# CMP 6
+CMP 0 -96.90528498 1.41789912 180 N FB1 BLM15HG601SN1D ;0=1,1=11.5000
+PRP Case_Code_(Imperial) '0402'
+PRP Case_Code_(Metric) '1005'
+PRP Case/Package '0402'
+PRP Core_Material 'Ferrite'
+PRP Current_Rating '300mA'
+PRP DC_Current '300mA'
+PRP DC_Resistance_(DCR) '700mR'
+PRP DC_Resistance-Max '700mR'
+PRP Depth '0.5mm'
+PRP Frequency '100MHz'
+PRP Height '0.5mm'
+PRP Impedance '600R'
+PRP Lead_Free 'Lead Free'
+PRP Length '1mm'
+PRP Material 'Steel'
+PRP Max_Current_Rating '300mA'
+PRP Max_DC_Current '300mA'
+PRP Max_Operating_Temperature '125°C'
+PRP Military_Standard 'Not'
+PRP Min_Operating_Temperature '-55°C'
+PRP Number_of_Circuits '1'
+PRP Number_of_Lines '1'
+PRP Number_of_Pins '2'
+PRP Package_Quantity '1'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP REACH_SVHC 'No SVHC'
+PRP Series 'BLM15H'
+PRP Shielding 'Unshielded'
+PRP Termination 'SMD/SMT'
+PRP Test_Frequency '100MHz'
+PRP Tolerance '25%'
+PRP Width '0.5mm'
+TOP 0 -97.28384658 1.41789912 0 N 17 2 1
+TOP 1 -96.52672084 1.41789912 0 N 34 1 2
+#
+# CMP 7
+CMP 21 -60.0964 -1.9304 270 N TP24 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -60.0964 -1.9304 270 N 10 1 1
+#
+# CMP 8
+CMP 21 -37.7867545 -2.13229952 270 N TP23 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -37.7867545 -2.13229952 270 N 8 0 1
+#
+# CMP 9
+CMP 21 -25.654 -2.64281412 270 N TP22 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -25.654 -2.64281412 270 N 24 0 1
+#
+# CMP 10
+CMP 21 -28.5496 -2.64281412 270 N TP21 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -28.5496 -2.64281412 270 N 25 0 1
+#
+# CMP 11
+CMP 21 -31.15142106 -2.406777 270 N TP20 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -31.15142106 -2.406777 270 N 26 0 1
+#
+# CMP 12
+CMP 21 -88.48351874 3.3482915 270 N TP19 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -88.48351874 3.3482915 270 N 33 0 1
+#
+# CMP 13
+CMP 21 -69.59460046 5.3901594 270 N TP18 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -69.59460046 5.3901594 270 N 32 0 1
+#
+# CMP 14
+CMP 21 -93.94538996 3.87253226 270 N TP17 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -93.94538996 3.87253226 270 N 30 0 1
+#
+# CMP 15
+CMP 21 -76.16653804 5.99212924 270 N TP16 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -76.16653804 5.99212924 270 N 6 0 1
+#
+# CMP 16
+CMP 21 -91.47122676 3.71976142 270 N TP14 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -91.47122676 3.71976142 270 N 23 0 1
+#
+# CMP 17
+CMP 21 -37.38478934 0.04499864 270 N TP13 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -37.38478934 0.04499864 270 N 7 0 1
+#
+# CMP 18
+CMP 21 -34.861754 -0.2889504 270 N TP12 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -34.861754 -0.2889504 270 N 15 0 1
+#
+# CMP 19
+CMP 21 -53.594 3.556 270 N TP11 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -53.594 3.556 270 N 12 0 1
+#
+# CMP 20
+CMP 21 -34.20544086 3.3782 270 N TP10 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -34.20544086 3.3782 270 N 31 17 1
+#
+# CMP 21
+CMP 21 -9.017 -6.731 270 N TP9 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -9.017 -6.731 270 N 31 18 1
+#
+# CMP 22
+CMP 21 -9.017 6.858 270 N TP8 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -9.017 6.858 270 N 31 19 1
+#
+# CMP 23
+CMP 21 -16.03584296 -6.8317618 270 N TP7 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -16.03584296 -6.8317618 270 N 31 20 1
+#
+# CMP 24
+CMP 21 -60.325 5.842 270 N TP6 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -60.325 5.842 270 N 31 21 1
+#
+# CMP 25
+CMP 21 -27.1018 7.747 270 N TP5 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -27.1018 7.747 270 N 31 22 1
+#
+# CMP 26
+CMP 21 -61.9506 -7.83853906 270 N TP4 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -61.9506 -7.83853906 270 N 31 23 1
+#
+# CMP 27
+CMP 21 -20.2692 -2.2352 270 N TP3 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -20.2692 -2.2352 270 N 28 0 1
+#
+# CMP 28
+CMP 21 -44.3992 4.50868034 0 N TP2 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -44.3992 4.50868034 180 N 27 0 1
+#
+# CMP 29
+CMP 21 -65.39209934 4.73846398 0 N TP1 TPOINT ;0=1,1=1.4500
+PRP MFG 'NONE'
+PRP MFG_PN 'NONE'
+TOP 0 -65.39209934 4.73846398 180 N 34 0 1
+#
+# CMP 30
+CMP 0 -96.6724 -4.7244 180 N FB3 BLM15HG601SN1D ;0=1,1=1.4500
+PRP Case_Code_(Imperial) '0402'
+PRP Case_Code_(Metric) '1005'
+PRP Case/Package '0402'
+PRP Core_Material 'Ferrite'
+PRP Current_Rating '300mA'
+PRP DC_Current '300mA'
+PRP DC_Resistance_(DCR) '700mR'
+PRP DC_Resistance-Max '700mR'
+PRP Depth '0.5mm'
+PRP Frequency '100MHz'
+PRP Height '0.5mm'
+PRP Impedance '600R'
+PRP Lead_Free 'Lead Free'
+PRP Length '1mm'
+PRP Material 'Steel'
+PRP Max_Current_Rating '300mA'
+PRP Max_DC_Current '300mA'
+PRP Max_Operating_Temperature '125°C'
+PRP Military_Standard 'Not'
+PRP Min_Operating_Temperature '-55°C'
+PRP Number_of_Circuits '1'
+PRP Number_of_Lines '1'
+PRP Number_of_Pins '2'
+PRP Package_Quantity '1'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP REACH_SVHC 'No SVHC'
+PRP Series 'BLM15H'
+PRP Shielding 'Unshielded'
+PRP Termination 'SMD/SMT'
+PRP Test_Frequency '100MHz'
+PRP Tolerance '25%'
+PRP Width '0.5mm'
+TOP 0 -97.0509616 -4.7244 0 N 14 0 1
+TOP 1 -96.29383586 -4.7244 0 N 28 1 2
+#
+# CMP 31
+CMP 0 -96.8502 -2.3368 135 N FB2 BLM15HG601SN1D ;0=1,1=11.5000
+PRP Case_Code_(Imperial) '0402'
+PRP Case_Code_(Metric) '1005'
+PRP Case/Package '0402'
+PRP Core_Material 'Ferrite'
+PRP Current_Rating '300mA'
+PRP DC_Current '300mA'
+PRP DC_Resistance_(DCR) '700mR'
+PRP DC_Resistance-Max '700mR'
+PRP Depth '0.5mm'
+PRP Frequency '100MHz'
+PRP Height '0.5mm'
+PRP Impedance '600R'
+PRP Lead_Free 'Lead Free'
+PRP Length '1mm'
+PRP Material 'Steel'
+PRP Max_Current_Rating '300mA'
+PRP Max_DC_Current '300mA'
+PRP Max_Operating_Temperature '125°C'
+PRP Military_Standard 'Not'
+PRP Min_Operating_Temperature '-55°C'
+PRP Number_of_Circuits '1'
+PRP Number_of_Lines '1'
+PRP Number_of_Pins '2'
+PRP Package_Quantity '1'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP REACH_SVHC 'No SVHC'
+PRP Series 'BLM15H'
+PRP Shielding 'Unshielded'
+PRP Termination 'SMD/SMT'
+PRP Test_Frequency '100MHz'
+PRP Tolerance '25%'
+PRP Width '0.5mm'
+TOP 0 -97.11788298 -2.06911702 45 N 16 0 1
+TOP 1 -96.58251448 -2.60448552 45 N 27 1 2
+#
+# CMP 32
+CMP 16 -99.72059304 0 90 N J1 1-2040832-6 ;0=1,1=0.0000
+PRP Connector_Type 'CARD EDGE CONNECTOR'
+PRP Contact_Finish_-_Mating 'NOT SPECIFIED'
+PRP Manufacturer_Series '2040832'
+PRP Reach_SVHC_Compliant 'Yes'
+PRP RoHS_Compliant 'Yes'
+TOP 0 -101.18559138 5.00000016 0 N 31 27 1
+TOP 1 -98.4205931 4.75000066 0 N 29 0 2
+TOP 2 -101.18559138 4.50000116 0 N 3 2 3
+TOP 3 -98.4205931 4.24999912 0 N 6 1 4
+TOP 4 -101.18559138 3.99999962 0 N 31 25 5
+TOP 5 -98.4205931 3.75000012 0 N 30 1 6
+TOP 6 -101.18559138 3.50000062 0 N 3 0 7
+TOP 7 -98.4205931 3.25000112 0 N 23 1 8
+TOP 8 -101.18559138 2.99999908 0 N 31 24 9
+TOP 9 -98.4205931 2.74999958 0 N 33 1 10
+TOP 10 -101.18559138 2.50000008 0 N 3 1 11
+TOP 11 -98.4205931 2.25000058 0 N 32 1 12
+TOP 12 -101.18559138 2.00000108 0 N 31 26 13
+TOP 13 -98.4205931 1.74999904 0 N 17 0 14
+TOP 14 -101.18559138 1.49999954 0 N 3 3 15
+TOP 15 -98.4205931 1.25000004 0 N 17 1 16
+TOP 16 -101.18559138 1.00000054 0 N 31 28 17
+TOP 17 -98.4205931 0.75000104 0 N 1 0 18
+TOP 18 -101.18559138 0.499999 0 N 3 4 19
+TOP 19 -98.4205931 0.2499995 0 N 15 1 20
+TOP 20 -101.18559138 0 0 N 31 29 21
+TOP 21 -98.4205931 -0.2499995 0 N 7 1 22
+TOP 22 -101.18559138 -0.499999 0 N 3 5 23
+TOP 23 -98.4205931 -0.75000104 0 N 10 0 24
+TOP 24 -101.18559138 -1.00000054 0 N 31 30 25
+TOP 25 -98.4205931 -1.25000004 0 N 8 1 26
+TOP 26 -101.18559138 -1.49999954 0 N 3 6 27
+TOP 27 -98.4205931 -1.74999904 0 N 16 1 28
+TOP 28 -101.18559138 -2.00000108 0 N 31 31 29
+TOP 29 -98.4205931 -2.25000058 0 N 16 2 30
+TOP 30 -101.18559138 -2.50000008 0 N 3 7 31
+TOP 31 -98.4205931 -2.74999958 0 N 26 1 32
+TOP 32 -101.18559138 -2.99999908 0 N 31 32 33
+TOP 33 -98.4205931 -3.25000112 0 N 25 1 34
+TOP 34 -101.18559138 -3.50000062 0 N 3 8 35
+TOP 35 -98.4205931 -3.75000012 0 N 24 1 36
+TOP 36 -101.18559138 -3.99999962 0 N 31 33 37
+TOP 37 -98.4205931 -4.24999912 0 N 14 1 38
+TOP 38 -101.18559138 -4.50000116 0 N 3 9 39
+TOP 39 -98.4205931 -4.75000066 0 N 14 2 40
+TOP 40 -101.18559138 -5.00000016 0 N 31 34 41
+TOP 41 -100.57059134 -5.54999906 0 N 0 1 42
+TOP 42 -100.57059134 5.54999906 0 N 0 0 43
+#

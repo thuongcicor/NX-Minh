@@ -1,0 +1,71 @@
+Altium Designer Pick and Place Locations
+C:\Users\Public\Documents\Altium\105338-001 Rev D System\Project Outputs for 105338-001 Rev D System\Pick Place\Pick Place for System_PCBA_105338-001(Production).txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       07/07/25
+Time:       12:35
+Revision:   048935bc1ecff05eec410615a0739f89c6e295c7
+Variant:    Production
+Units used: mil
+
+Designator Comment                  Layer       Footprint                  Center-X(mil) Center-Y(mil) Rotation Description                                                                                            
+U4         SN74LVC1G08DCK3          TopLayer    FP-DCK0005A-IPC_B          -572.457      -85.196       0        "AND Gate, LVC/LCX/Z Series, 1-Func, 2-Input, CMOS, PDSO5"                                             
+TP28       TPOINT                   BottomLayer TPOINT_040                 -57.087       12.272        90       ""                                                                                                     
+TP27       TPOINT                   BottomLayer TPOINT_040                 -191.568      -194.599      90       ""                                                                                                     
+TP26       TPOINT                   BottomLayer TPOINT_040                 -325.693      -47.301       90       ""                                                                                                     
+TP25       TPOINT                   BottomLayer TPOINT_040                 -300.000      87.417        90       ""                                                                                                     
+R21        9999911                  TopLayer    RESC0402(1005)_N           -696.000      -86.000       180      "RES SMD 100K Ohm 1% 1/16W 0402"                                                                       
+R20        9999911                  TopLayer    RESC0402(1005)_N           -408.000      -196.000      180      "RES SMD 100K Ohm 1% 1/16W 0402"                                                                       
+R19        9999911                  TopLayer    RESC0402(1005)_N           -486.626      -84.315       270      "RES SMD 100K Ohm 1% 1/16W 0402"                                                                       
+R18        9999911                  TopLayer    RESC0402(1005)_N           -446.834      39.189        270      "RES SMD 100K Ohm 1% 1/16W 0402"                                                                       
+R17        9999911                  TopLayer    RESC0402(1005)_N           -606.339      -1.323        0        "RES SMD 100K Ohm 1% 1/16W 0402"                                                                       
+R16        9999911                  TopLayer    RESC0402(1005)_N           -552.398      51.000        270      "RES SMD 100K Ohm 1% 1/16W 0402"                                                                       
+R13        9999911                  TopLayer    RESC0402(1005)_N           -174.329      -123.591      180      "RES SMD 100K Ohm 1% 1/16W 0402"                                                                       
+R7         ERJ-3EKF91R0V            TopLayer    RESC1608X55X30NL15T15      -233.066      -77.000       0        "Fixed Resistor, Metal Glaze/thick Film, 0.1W, 91ohm, 75V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0603" 
+Q4         NTJD5121NT1G             TopLayer    ONSC-SC70-6-419B-02_V      -317.414      -180.398      180      "MOSFET 2N-CH 60V 0.295A SOT363"                                                                       
+Q3         NTJD5121NT1G             TopLayer    ONSC-SC70-6-419B-02_V      -410.417      -98.000       180      "MOSFET 2N-CH 60V 0.295A SOT363"                                                                       
+Q2         NTJD5121NT1G             TopLayer    ONSC-SC70-6-419B-02_V      -369.000      51.000        90       "MOSFET 2N-CH 60V 0.295A SOT363"                                                                       
+Q1         NTJD5121NT1G             TopLayer    ONSC-SC70-6-419B-02_V      -121.220      -62.378       180      "MOSFET 2N-CH 60V 0.295A SOT363"                                                                       
+C11        GRM155R71C104KA88J       TopLayer    FP-GRM155-0_05-MFG         -514.000      -9.000        180      "CAP CER 0.1UF 16V X7R 0402"                                                                           
+P1         61300211021              TopLayer    61300211021                -3492.194     -204.569      180      "CONN HEADER R/A 2POS 2.54MM"                                                                          
+C15        GRM155R71C104KA88J       TopLayer    FP-GRM155-0_05-MFG         -3830.000     -203.000      270      "CAP CER 0.1UF 16V X7R 0402"                                                                           
+FB4        BLM18SG221TN1D           BottomLayer FP-BLM18-0_15-t0_5-IPC_A   -3643.086     -192.173      0        "Chip Ferrite Bead, 0603, 220O @ 100MHz, 25%, 0.04O, 2.5A"                                             
+J4         S3B-PH-SM4-TB(LF)(SN)    BottomLayer FP-S3B-PH-SM4-TB_LF_SN-MFG -3195.630     0.000         90       "CONN HEADER SMD R/A 3POS 2MM"                                                                         
+C17        GRM155R71C104KA88J       TopLayer    FP-GRM155-0_05-MFG         -3790.000     20.000        90       "CAP CER 0.1UF 16V X7R 0402"                                                                           
+C18        GRM155R71C104KA88J       TopLayer    FP-GRM155-0_05-MFG         -3799.000     -140.000      0        "CAP CER 0.1UF 16V X7R 0402"                                                                           
+C16        GRM188R71A225KE15D       TopLayer    FP-GRM188-0_1-e0_2_0_5-MFG -1890.128     87.000        0        "Chip Multilayer Ceramic Capacitors for General Purpose, 0603, 2.2uF, X7R, 15%, 10%, 10V"              
+FB1        BLM15HG601SN1D           BottomLayer FP-BLM15-0_05-IPC_C        -3815.169     55.823        0        "Chip Ferrite Bead, 0402, 600O @ 100MHz, 0.7O, 25%, 300mA"                                             
+C14        GRM155R71C104KA88J       TopLayer    FP-GRM155-0_05-MFG         -3847.000     -113.000      270      "CAP CER 0.1UF 16V X7R 0402"                                                                           
+C1         GRM155R71C104KA88J       TopLayer    FP-GRM155-0_05-MFG         -3840.000     20.000        270      "CAP CER 0.1UF 16V X7R 0402"                                                                           
+R6         ERJ2RKF33R0X             TopLayer    RESC1005X40X25LL05T05      -2895.748     140.732       0        "RES SMD 33 OHM 1% 1/10W 0402"                                                                         
+C6         GRM155R71C104KA88J       TopLayer    FP-GRM155-0_05-MFG         -2703.898     270.000       0        "CAP CER 0.1UF 16V X7R 0402"                                                                           
+FID3       Comment                  TopLayer    FIDUCIAL_SM                -5850.000     -3014.453     0        FIDUCIAL                                                                                               
+FID2       Comment                  TopLayer    FIDUCIAL_SM                -5850.000     -3014.453     0        FIDUCIAL                                                                                               
+FID1       Comment                  TopLayer    FIDUCIAL_SM                -5850.000     -3014.453     0        FIDUCIAL                                                                                               
+R22        RC0603JR-070RL           TopLayer    RESC1608X55X25ML10T15      -2080.866     154.817       0        "Chip Resistor, 0 Ohm, +/- 5%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric), RoHS, Tape and Reel"        
+J2         SM02B-SURS-TF(LF)(SN)    TopLayer    FP-SM02B-SURS-TF_LF_SN-MFG -2066.000     291.079       180      "CONN HEADER SMD R/A 2POS 0.8MM"                                                                       
+R15        RC0603FR-07470KL         TopLayer    RESC1608X55X25ML10T15      -1577.376     90.094        270      "Chip Resistor, 470 KOhm, +/- 1%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric), RoHS, Tape and Reel"     
+R14        RC0603FR-07470KL         TopLayer    RESC1608X55X25ML10T15      -1674.146     -91.728       90       "Chip Resistor, 470 KOhm, +/- 1%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric), RoHS, Tape and Reel"     
+FB3        BLM15HG601SN1D           BottomLayer FP-BLM15-0_05-IPC_C        -3806.000     -186.000      0        "Chip Ferrite Bead, 0402, 600O @ 100MHz, 0.7O, 25%, 300mA"                                             
+C10        C0603C560G5GACTU         TopLayer    FP-C0603C-CF-MFG           -2110.000     -46.347       270      "CAP CER 56PF 50V 2% NP0 0603"                                                                         
+C9         GRM155R71C104KA88J       TopLayer    FP-GRM155-0_05-MFG         -1337.663     -49.370       270      "CAP CER 0.1UF 16V X7R 0402"                                                                           
+U1         IQS231B00004000-TSR      TopLayer    SOT-23-6                   -2010.000     -116.347      90       "Capacitive Touch Sensors Single Channel Capacitive Proximity/Touch Controller for SAR Applications"   
+R5         ERJ-3EKF91R0V            TopLayer    RESC1608X55X30NL15T15      -211.969      23.000        180      "Fixed Resistor, Metal Glaze/thick Film, 0.1W, 91ohm, 75V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0603" 
+R2         ERJ-3EKF91R0V            TopLayer    RESC1608X55X30NL15T15      -233.066      -29.394       0        "Fixed Resistor, Metal Glaze/thick Film, 0.1W, 91ohm, 75V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0603" 
+R1         10013106                 TopLayer    RESC0603(1608)_N           -210.000      80.000        180      "RES SMD 150 Ohm 1% 1/10W 0603"                                                                        
+FB2        BLM15HG601SN1D           BottomLayer FP-BLM15-0_05-IPC_C        -3813.000     -92.000       315      "Chip Ferrite Bead, 0402, 600O @ 100MHz, 0.7O, 25%, 300mA"                                             
+U3         TS5A23159DGSR            TopLayer    FP-DGS0010A-MFG            -1487.668     -33.642       0        "IC SWITCH SPDT DUAL 10VSSOP"                                                                          
+R8         RC0603FR-0747RL          TopLayer    FP-RC0603-0_55-MFG         -1881.535     175.295       0        "RES 47 OHM 1% 1/10W 0603"                                                                             
+R9         RC0603FR-071KL           TopLayer    FP-RC0603-0_55-IPC_C       -2110.000     48.653        90       "RES 1K OHM 1% 1/10W 0603"                                                                             
+R12        RC0603FR-07470KL         TopLayer    RESC1608X55X25ML10T15      -1674.315     15.354        270      "Chip Resistor, 470 KOhm, +/- 1%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric), RoHS, Tape and Reel"     
+C3         C0402C101J3GACTU         TopLayer    FP-C0402-BB-MFG            -1995.000     3.653         0        "CAP CER 100PF 25V C0G/NP0 0402"                                                                       
+C7         GRM21BR71C475KE51L       TopLayer    FP-GRM21B-0_15-IPC_C       -1825.000     -83.592       270      "Chip Multilayer Ceramic Capacitors for General Purpose, 0805, 4.7uF, X7R, 15%, 10%, 16V"              
+C2         GRM155R71C104KA88J       TopLayer    FP-GRM155-0_05-MFG         -3792.000     -203.000      270      "CAP CER 0.1UF 16V X7R 0402"                                                                           
+C8         C0402C101J3GACTU         TopLayer    FP-C0402-BB-MFG            -1910.000     -76.347       270      "CAP CER 100PF 25V C0G/NP0 0402"                                                                       
+J1         1-2040832-6              BottomLayer New_footprint_1            -3929.256     0.000         270      "FFC/FPC Connector, 41 Contact(s), 1 Row(s), Female, Right Angle, Natural Insulator"                   
+U2         LIS2DW12TR               TopLayer    FP-LGA12-DM00170568-MFG    -2749.787     177.102       0        "ACCEL 2-16G I2C/SPI 12LGA"                                                                            
+C5         GRM155R71C104KA88J       TopLayer    FP-GRM155-0_05-MFG         -2655.000     170.000       270      "CAP CER 0.1UF 16V X7R 0402"                                                                           
+C4         CGA5L1X7R1C106K160AC     TopLayer    FP-CGA5L-0_3-0_1-IPC_A     -2574.492     114.703       270      "Cap Ceramic 10uF 16V X7R 10% Pad SMD 1206 +125°C Automotive T/R"                                      
+D1         CLY6D-FKC-CK1N1D1BB7D3D3 TopLayer    FP-CLY6D-FKC-MFG           0.000         0.000         90       "LED RGB DIFFUSED 6PLCC SMD"                                                                           

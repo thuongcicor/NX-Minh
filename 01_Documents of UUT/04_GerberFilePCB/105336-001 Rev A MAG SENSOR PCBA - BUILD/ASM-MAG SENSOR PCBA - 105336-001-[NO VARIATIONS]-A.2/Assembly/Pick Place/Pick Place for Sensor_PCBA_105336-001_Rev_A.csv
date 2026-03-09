@@ -1,0 +1,18 @@
+Altium Designer Pick and Place Locations
+C:\Users\danik\AppData\Local\TempReleases\Snapshot\1\Assembly\Assembly\Pick Place\Pick Place for Sensor_PCBA_105336-001_Rev_A.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       20/09/24
+Time:       13:02
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mm
+
+"Designator","Comment","Layer","Footprint","Center-X(mm)","Center-Y(mm)","Rotation","Description","Ref-X(mm)","Ref-Y(mm)","Pad-X(mm)","Pad-Y(mm)"
+"Designator11","Comment","TopLayer","IOU_LOGO_200X200","-148.5900mm","-76.5671mm","0","","-0.3536mm","3.6830mm","-148.5900mm","-76.5671mm"
+"U1","MLX90393SLW-ABA-011-RE","TopLayer","FP-MLX90393SLW-ABA-011-RE-IPC_C","-4.8732mm","9.2052mm","180","SENSOR HALL I2C/SPI 16QFN","-4.8732mm","9.2052mm","-3.4701mm","8.4552mm"
+"J1","20PS-JMCS-G-1B-TF(N)(LF)(SN)","TopLayer","FP-20PS-JMCS-G-1B-TF_N_L-MFG","3.0138mm","21.8910mm","90","CONN PLUG 20POS R/A SMD GOLD","3.1763mm","21.8910mm","4.7763mm","19.6410mm"
+"C2","GCM155R71C104KA55D","TopLayer","FP-GCM155-0_05-IPC_C","-1.2738mm","11.2268mm","0","Ceramic Capacitor for Automotive 100nF ±10% 16VDC X7R 0402 Paper T/R","-1.2738mm","11.2268mm","-1.6524mm","11.2268mm"
+"C1","GCM155R71C104KA55D","TopLayer","FP-GCM155-0_05-IPC_C","-1.3018mm","7.7216mm","180","Ceramic Capacitor for Automotive 100nF ±10% 16VDC X7R 0402 Paper T/R","-1.3018mm","7.7216mm","-0.9232mm","7.7216mm"
